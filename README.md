@@ -11,54 +11,7 @@ Benefits include the "Standard Savings Account" plus access to "GCash transfer".
 The UpSave account offers the highest interest rate of 4.0%.
 Benefits include the "Standard Savings Account" plus "with Insurance".
 
-Develop a decorator pattern approach that will implement the given UML diagram.
-<img width="806" height="545" alt="image" src="https://github.com/user-attachments/assets/246f8797-ae29-49f5-895f-5974f3570a56" />
-
-The content of your Cimb.java should ONLY contain the following codes with the exception of inserting your own package name :
-
-public class Cimb {
-
-	public static void main(String[] args) {
-		
-		SavingsAccount account = new SavingsAccount();
-		
-		account.setAccountNumber(1234);
-		account.setAccountName("Juan Dela Cruz");
-		account.setBalance(10000.0);
-		
-		System.out.println(account.showInfo());
-		System.out.println("Account type: " + account.showAccountType());
-		System.out.println("Interest rate: " + account.getInterestRate());
-		System.out.println("New balance: " + account.computeBalanceWithInterest());
-		System.out.println("Benefits: " + account.showBenefits());
-		
-		System.out.println("----------------------");
-		
-		GSave gSave = new GSave(account);
-		System.out.println(gSave.showInfo());
-		System.out.println("Account type: " + gSave.showAccountType());
-		System.out.println("Interest rate: " + gSave.getInterestRate());
-		System.out.println("New balance: " + gSave.computeBalanceWithInterest());
-		System.out.println("Benefits: " + gSave.showBenefits());
-		
-		System.out.println("----------------------");
-		
-		UpSave upSave = new UpSave(account);
-		System.out.println(upSave.showInfo());
-		System.out.println("Account type: " + upSave.showAccountType());
-		System.out.println("Interest rate: " + upSave.getInterestRate());
-		System.out.println("New balance: " + upSave.computeBalanceWithInterest());
-		System.out.println("Benefits: " + upSave.showBenefits());
-	}
-}
-
-You should display the following output:
-
-<img width="548" height="492" alt="image" src="https://github.com/user-attachments/assets/ccbf33f3-46d1-49a9-ab00-c0c16ceaf769" />
-
-
-
-Description of the following Methods:
+Methods:
 1. showAccountType() - Returns "Savings Account", "GSave" or "UpSave"
 2. getInterestRate() - 1% for Savings Account; 2.5% for GSave; 4.0% for UpSave
 3. getBalance() - Returns the balance of the account set.
@@ -66,5 +19,8 @@ Description of the following Methods:
 5. computeBalanceWithInterest() - Returns the balance plus the interest depending on the interest rate.
 6. showInfo() - Returns details of account number, account name, and balance.
 
-BankAccountDecorator must be an interface. 
-Follow instructions.  You are not allowed to insert other methods except what is stated in the diagram (setters and getters are allowed).
+# UML Diagram
+<img width="727" height="707" alt="image" src="https://github.com/user-attachments/assets/3cf795c5-b20d-4cf2-959b-2a4825dd5da3" />
+
+# Output
+<img width="1105" height="716" alt="image" src="https://github.com/user-attachments/assets/62001d7d-2c74-4b69-9911-cc0747784e65" />
