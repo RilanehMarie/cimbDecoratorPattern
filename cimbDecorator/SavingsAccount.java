@@ -1,4 +1,3 @@
-package cimb;
 
 public class SavingsAccount implements BankAccount {
     private String accountNumber;
@@ -53,7 +52,7 @@ public class SavingsAccount implements BankAccount {
     @Override
     public String showInfo() {
         return "Account number: " + accountNumber + "\n"
-             + "Account name: " + accountName + "\n"
-             + "Balance: " + balance;
+                + "Account name: " + accountName + "\n"
+                + "Balance: " + balance;
     }
 }

@@ -1,9 +1,8 @@
-package cimb;
 
-public class GSave implements BankAccountDecorator {
+public class UpSave implements BankAccountDecorator {
     private BankAccount bankAccount;
 
-    public GSave(BankAccount bankAccount) {
+    public UpSave(BankAccount bankAccount) {
         setBankAccount(bankAccount);
     }
 
@@ -14,12 +13,12 @@ public class GSave implements BankAccountDecorator {
 
     @Override
     public String showAccountType() {
-        return "GSave";
+        return "UpSave";
     }
 
     @Override
     public Double getInterestRate() {
-        return 0.025;
+        return 0.04;
     }
 
     @Override
@@ -29,7 +28,7 @@ public class GSave implements BankAccountDecorator {
 
     @Override
     public String showBenefits() {
-        return bankAccount.showBenefits() + ", GCash Transfer";
+        return bankAccount.showBenefits() + ", With Insurance";
     }
 
     @Override

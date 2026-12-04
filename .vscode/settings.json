@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": [
+    "files (1)",
+    "cimbDecorator"
+  ],
+  "java.debug.settings.onBuildFailureProceed": true
+}
